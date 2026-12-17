@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-16T22:51:26-03:00",
+ "updated_at": "2026-12-16T22:55:17-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 5839,
+   "value": 5841,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2424,
+   "value": 2425,
    "unit": "seguidores"
   },
   {
@@ -25,11 +25,11 @@
    "title": "¿De qué vive Santa Cruz?",
    "published_at": "2026-12-16T19:43:28-03:00",
    "instagram": {
-    "views": 1314,
+    "views": 1329,
     "url": "https://www.instagram.com/reel/DhBsq29KkmQ/"
    },
    "tiktok": {
-    "views": 494,
+    "views": 505,
     "url": "https://www.tiktok.com/@datero6/video/7720036209795419444"
    }
   },
@@ -37,11 +37,11 @@
    "title": "¿Cuántos aeropuertos tiene Argentina?",
    "published_at": "2026-12-15T21:45:08-03:00",
    "instagram": {
-    "views": 7366,
+    "views": 7387,
     "url": "https://www.instagram.com/reel/Dg_Vf1ZBCel/"
    },
    "tiktok": {
-    "views": 13928,
+    "views": 13949,
     "url": "https://www.tiktok.com/@datero6/video/7719696393744502037"
    }
   },
@@ -53,7 +53,7 @@
     "url": "https://www.instagram.com/reel/Dg8lmpvh14Q/"
    },
    "tiktok": {
-    "views": 4706,
+    "views": 4709,
     "url": "https://www.tiktok.com/@datero6/video/7719300267153362228"
    }
   }
