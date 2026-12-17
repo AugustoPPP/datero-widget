@@ -1,0 +1,118 @@
+{
+ "updated_at": "2026-12-16T22:33:13-03:00",
+ "kpis": [
+  {
+   "id": "vistas_totales",
+   "label": "Vistas totales",
+   "value": 746143,
+   "unit": "vistas",
+   "delta": null,
+   "delta_period": "vs. semana anterior"
+  },
+  {
+   "id": "vistas_7d",
+   "label": "Vistas 7 días",
+   "value": null,
+   "unit": "vistas",
+   "delta": null,
+   "delta_period": "vs. semana anterior"
+  },
+  {
+   "id": "seguidores_ig",
+   "label": "Seguidores IG",
+   "value": 5835,
+   "unit": "personas",
+   "delta": null,
+   "delta_period": "vs. semana anterior"
+  },
+  {
+   "id": "seguidores_tt",
+   "label": "Seguidores TikTok",
+   "value": 2423,
+   "unit": "personas",
+   "delta": null,
+   "delta_period": "vs. semana anterior"
+  },
+  {
+   "id": "suscriptores_yt",
+   "label": "Suscriptores YT",
+   "value": 94,
+   "unit": "personas",
+   "delta": null,
+   "delta_period": "vs. semana anterior"
+  }
+ ],
+ "series": {
+  "label": "Vistas por día",
+  "points": []
+ },
+ "top": [
+  {
+   "title": "En 2026, La Pampa queda sexta por habitante, arriba del promedio del…",
+   "value": 110983,
+   "url": "https://www.instagram.com/reel/DgYbqvPopHa/",
+   "red": "instagram"
+  },
+  {
+   "title": "En 2024, lo que más pesó en Entre Ríos fue el comercio (29 %).",
+   "value": 80442,
+   "url": "https://www.instagram.com/reel/DgV6soJRpFC/",
+   "red": "instagram"
+  },
+  {
+   "title": "En 2024, más de un tercio de lo que produjo San Luis salió de la…",
+   "value": 72134,
+   "url": "https://www.tiktok.com/@datero6/video/7715219713713884436",
+   "red": "tiktok"
+  },
+  {
+   "title": "En 2024, lo que más pesó en Entre Ríos fue el comercio (29 %).",
+   "value": 56379,
+   "url": "https://www.tiktok.com/@datero6/video/7713252292148923669",
+   "red": "tiktok"
+  },
+  {
+   "title": "Buscamos gemelos para Santa Fe:",
+   "value": 25374,
+   "url": "https://www.instagram.com/reel/DgXzbj_BE4M/",
+   "red": "instagram"
+  },
+  {
+   "title": "En 2024, en Córdoba el comercio (25 %) pesó más que la industria (17…",
+   "value": 25189,
+   "url": "https://www.tiktok.com/@datero6/video/7712591200754175253",
+   "red": "tiktok"
+  },
+  {
+   "title": "Buscamos gemelos para Santa Fe:",
+   "value": 20375,
+   "url": "https://www.tiktok.com/@datero6/video/7713956601459182854",
+   "red": "tiktok"
+  },
+  {
+   "title": "En 2024, lo que más pesó en Río Negro fue el comercio (20 %).",
+   "value": 18054,
+   "url": "https://www.instagram.com/reel/DgtOXrhTkU6/",
+   "red": "instagram"
+  },
+  {
+   "title": "Buscamos gemelos para La Pampa:",
+   "value": 16250,
+   "url": "https://www.instagram.com/reel/DgfjX6Fh9Am/",
+   "red": "instagram"
+  },
+  {
+   "title": "En 2024, lo que más pesó en Mendoza fue la industria (23 %), y…",
+   "value": 15981,
+   "url": "https://www.tiktok.com/@datero6/video/7714460916464700693",
+   "red": "tiktok"
+  }
+ ],
+ "vistas_por_red": {
+  "instagram": 401956,
+  "tiktok": 310178,
+  "youtube": 34009
+ },
+ "redes_sin_leer": [],
+ "dashboard_url": "https://claude.ai/artifact/8J5QbmobiqzVWgxPzZwX2S"
+}
