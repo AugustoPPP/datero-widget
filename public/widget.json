@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-16T22:37:49-03:00",
+ "updated_at": "2026-12-16T22:46:41-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 5835,
+   "value": 5839,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2423,
+   "value": 2424,
    "unit": "seguidores"
   },
   {
@@ -22,38 +22,38 @@
  ],
  "latest_videos": [
   {
-   "title": "En 2024, lo que más pesó en Santa Cruz fue la minería, el petróleo y…",
+   "title": "¿De qué vive Santa Cruz?",
    "published_at": "2026-12-16T19:43:28-03:00",
    "instagram": {
-    "views": 1186,
+    "views": 1293,
     "url": "https://www.instagram.com/reel/DhBsq29KkmQ/"
    },
    "tiktok": {
-    "views": 470,
+    "views": 484,
     "url": "https://www.tiktok.com/@datero6/video/7720036209795419444"
    }
   },
   {
-   "title": "En 2025, el aeropuerto más usado del país fue Aeroparque, con 17,74…",
+   "title": "¿Cuántos aeropuertos tiene Argentina?",
    "published_at": "2026-12-15T21:45:08-03:00",
    "instagram": {
-    "views": 7321,
+    "views": 7360,
     "url": "https://www.instagram.com/reel/Dg_Vf1ZBCel/"
    },
    "tiktok": {
-    "views": 13869,
+    "views": 13915,
     "url": "https://www.tiktok.com/@datero6/video/7719696393744502037"
    }
   },
   {
-   "title": "En 2024, lo que más pesó en Chubut fue la minería, el petróleo y el…",
+   "title": "¿De qué vive Chubut?",
    "published_at": "2026-12-14T20:07:39-03:00",
    "instagram": {
-    "views": 4005,
+    "views": 4012,
     "url": "https://www.instagram.com/reel/Dg8lmpvh14Q/"
    },
    "tiktok": {
-    "views": 4685,
+    "views": 4699,
     "url": "https://www.tiktok.com/@datero6/video/7719300267153362228"
    }
   }

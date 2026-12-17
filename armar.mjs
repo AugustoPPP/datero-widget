@@ -66,14 +66,18 @@ async function instagram() {
   return { seguidores: cuenta.followers_count, videos }
 }
 
-// ---------- YouTube: solo suscriptores ----------
+// ---------- YouTube: suscriptores y títulos de los últimos videos ----------
 async function youtube() {
   const t = await json('https://oauth2.googleapis.com/token', {
     method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({ client_id: K.YT_CLIENT_ID, client_secret: K.YT_CLIENT_SECRET, refresh_token: K.YT_REFRESH_TOKEN, grant_type: 'refresh_token' }),
   })
-  const { items: [canal] } = await json('https://www.googleapis.com/youtube/v3/channels?part=statistics&mine=true', { headers: { Authorization: `Bearer ${t.access_token}` } })
-  return { seguidores: Number(canal.statistics.subscriberCount) }
+  const yt = (recurso, p) => json(`https://www.googleapis.com/youtube/v3/${recurso}?${new URLSearchParams(p)}`, { headers: { Authorization: `Bearer ${t.access_token}` } })
+  const { items: [canal] } = await yt('channels', { part: 'statistics,contentDetails', mine: 'true' })
+  // Solo para el nombre corto de cada reel: el título de YouTube empieza con la pregunta ("¿De qué vive Chubut?").
+  const { items = [] } = await yt('playlistItems', { part: 'snippet,contentDetails', playlistId: canal.contentDetails.relatedPlaylists.uploads, maxResults: '10' })
+  const titulos = items.map((i) => ({ titulo: i.snippet.title, hora: Date.parse(i.contentDetails.videoPublishedAt ?? i.snippet.publishedAt) }))
+  return { seguidores: Number(canal.statistics.subscriberCount), titulos }
 }
 
 // ---------- TikTok (el permiso dura 24 h y se renueva; el de renovación puede cambiar y se guarda cifrado) ----------
@@ -124,8 +128,19 @@ function isoAR(ms = Date.now()) {
   return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}:${p.second}-03:00`
 }
 
+// Nombre corto: la pregunta del título de YouTube ("¿De qué vive Chubut?"), o el título entero si no hay pregunta.
+// Si la pregunta es larga, se corta en su primera parte: "¿Cuántos aeropuertos tiene Argentina y cuál…?" → "¿Cuántos aeropuertos tiene Argentina?".
+function nombreCorto(t) {
+  let corto = t.match(/^¿[^?]+\?/)?.[0] ?? t.split(/[:|]/)[0].trim()
+  if (corto.length > 40) {
+    const corte = Math.max(...[' y ', ', ', ' o '].map((sep) => corto.lastIndexOf(sep, 40)))
+    if (corte > 15) corto = corto.slice(0, corte) + (corto.startsWith('¿') ? '?' : '')
+  }
+  return corto
+}
+
 /** Junta cada reel de Instagram con su par de TikTok y devuelve los 3 más nuevos. */
-function ultimosReels(ig, tt) {
+function ultimosReels(ig, tt, yt) {
   const libres = [...(tt?.videos ?? [])]
   const reels = (ig?.videos ?? []).map((v) => {
     let i = libres.findIndex((x) => clave(x.texto) && clave(x.texto) === clave(v.texto))
@@ -136,7 +151,11 @@ function ultimosReels(ig, tt) {
   for (const v of libres) reels.push({ texto: v.texto, hora: v.hora, instagram: null, tiktok: v })
   const red = (x) => (x ? { views: x.vistas, url: x.url } : null)
   return reels.sort((a, b) => b.hora - a.hora).slice(0, 3)
-    .map((r) => ({ title: titulo(r.texto) || 'Reel de DATERO', published_at: isoAR(r.hora), instagram: red(r.instagram), tiktok: red(r.tiktok) }))
+    .map((r) => {
+      const deYoutube = yt?.titulos.find((x) => Math.abs(x.hora - r.hora) < 3 * 3600e3)
+      return { ...r, nombre: deYoutube ? nombreCorto(deYoutube.titulo) : titulo(r.texto) }
+    })
+    .map((r) => ({ title: r.nombre || 'Reel de DATERO', published_at: isoAR(r.hora), instagram: red(r.instagram), tiktok: red(r.tiktok) }))
 }
 
 async function armar() {
@@ -155,7 +174,7 @@ async function armar() {
       { id: 'tiktok', label: 'TikTok', value: tt?.seguidores ?? previo('tiktok'), unit: 'seguidores' },
       { id: 'youtube', label: 'YouTube', value: yt?.seguidores ?? previo('youtube'), unit: 'suscriptores' },
     ],
-    latest_videos: ig || tt ? ultimosReels(ig, tt) : anterior?.latest_videos ?? [],
+    latest_videos: ig || tt ? ultimosReels(ig, tt, yt) : anterior?.latest_videos ?? [],
   }
   fs.mkdirSync(path.dirname(SALIDA), { recursive: true })
   fs.writeFileSync(SALIDA, JSON.stringify(salida, null, 1) + '\n')
