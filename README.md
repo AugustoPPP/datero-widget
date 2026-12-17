@@ -1,7 +1,7 @@
 # Widget de DATERO
 
-GitHub Actions corre `armar.mjs` cada 2 horas: lee Instagram, YouTube y TikTok por API, guarda una foto diaria en
-`datos/historial.json` y publica `public/widget.json` en GitHub Pages. No depende de ninguna PC.
+GitHub Actions corre `armar.mjs` cada 2 horas: lee por API los seguidores de Instagram, TikTok y YouTube y las vistas
+en Instagram y TikTok de los últimos 3 reels, y publica `public/widget.json` en GitHub Pages. No depende de ninguna PC.
 
 - Las claves están en los secrets del repo, nunca en el código.
 - `datos/tiktok_token.enc` es el permiso de TikTok cifrado (AES-256-GCM, clave en el secret `TT_TOKEN_KEY`):
