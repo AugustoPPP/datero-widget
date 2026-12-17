@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: '17 */2 * * *'   # cada 2 horas (UTC)
   workflow_dispatch: {}       # botón "Run workflow" para correrlo a mano
+  push:                       # al subir cambios de código (los commits del propio workflow no lo disparan)
+    branches: [main]
 
 permissions:
   contents: write
