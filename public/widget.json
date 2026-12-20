@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-19T20:10:28-03:00",
+ "updated_at": "2026-12-20T02:16:28-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 6015,
+   "value": 6032,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2458,
+   "value": 2462,
    "unit": "seguidores"
   },
   {
@@ -25,11 +25,11 @@
    "title": "¿De qué vive Santa Cruz?",
    "published_at": "2026-12-16T19:43:28-03:00",
    "instagram": {
-    "views": 2701,
+    "views": 2726,
     "url": "https://www.instagram.com/reel/DhBsq29KkmQ/"
    },
    "tiktok": {
-    "views": 3189,
+    "views": 3264,
     "url": "https://www.tiktok.com/@datero6/video/7720036209795419444"
    }
   },
@@ -37,11 +37,11 @@
    "title": "¿Cuántos aeropuertos tiene Argentina?",
    "published_at": "2026-12-15T21:45:08-03:00",
    "instagram": {
-    "views": 8681,
+    "views": 8752,
     "url": "https://www.instagram.com/reel/Dg_Vf1ZBCel/"
    },
    "tiktok": {
-    "views": 18507,
+    "views": 18640,
     "url": "https://www.tiktok.com/@datero6/video/7719696393744502037"
    }
   },
@@ -49,11 +49,11 @@
    "title": "¿De qué vive Chubut?",
    "published_at": "2026-12-14T20:07:39-03:00",
    "instagram": {
-    "views": 4327,
+    "views": 4337,
     "url": "https://www.instagram.com/reel/Dg8lmpvh14Q/"
    },
    "tiktok": {
-    "views": 6016,
+    "views": 6103,
     "url": "https://www.tiktok.com/@datero6/video/7719300267153362228"
    }
   }
