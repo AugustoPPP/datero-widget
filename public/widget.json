@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-21T12:44:56-03:00",
+ "updated_at": "2026-12-21T20:06:12-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 6078,
+   "value": 6092,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2479,
+   "value": 2486,
    "unit": "seguidores"
   },
   {
@@ -22,14 +22,26 @@
  ],
  "latest_videos": [
   {
+   "title": "¿A qué país se parece Santa Cruz?",
+   "published_at": "2026-12-21T18:18:12-03:00",
+   "instagram": {
+    "views": 935,
+    "url": "https://www.instagram.com/reel/DhObB9PRNAt/"
+   },
+   "tiktok": {
+    "views": 321,
+    "url": "https://www.tiktok.com/@datero6/video/7721869658810289428"
+   }
+  },
+  {
    "title": "¿De qué vive Santa Cruz?",
    "published_at": "2026-12-16T19:43:28-03:00",
    "instagram": {
-    "views": 2778,
+    "views": 2796,
     "url": "https://www.instagram.com/reel/DhBsq29KkmQ/"
    },
    "tiktok": {
-    "views": 3569,
+    "views": 3661,
     "url": "https://www.tiktok.com/@datero6/video/7720036209795419444"
    }
   },
@@ -37,24 +49,12 @@
    "title": "¿Cuántos aeropuertos tiene Argentina?",
    "published_at": "2026-12-15T21:45:08-03:00",
    "instagram": {
-    "views": 8999,
+    "views": 9095,
     "url": "https://www.instagram.com/reel/Dg_Vf1ZBCel/"
    },
    "tiktok": {
-    "views": 19061,
+    "views": 19157,
     "url": "https://www.tiktok.com/@datero6/video/7719696393744502037"
-   }
-  },
-  {
-   "title": "¿De qué vive Chubut?",
-   "published_at": "2026-12-14T20:07:39-03:00",
-   "instagram": {
-    "views": 4360,
-    "url": "https://www.instagram.com/reel/Dg8lmpvh14Q/"
-   },
-   "tiktok": {
-    "views": 6498,
-    "url": "https://www.tiktok.com/@datero6/video/7719300267153362228"
    }
   }
  ]
