@@ -1,35 +1,47 @@
 {
- "updated_at": "2026-12-22T18:33:18-03:00",
+ "updated_at": "2026-12-22T23:34:08-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 6113,
+   "value": 6116,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2497,
+   "value": 2499,
    "unit": "seguidores"
   },
   {
    "id": "youtube",
    "label": "YouTube",
-   "value": 98,
+   "value": 100,
    "unit": "suscriptores"
   }
  ],
  "latest_videos": [
   {
+   "title": "¿Cuánto afectan las fiestas de fin de año al consumo y la economía?",
+   "published_at": "2026-12-22T19:06:42-03:00",
+   "instagram": {
+    "views": 212,
+    "url": "https://www.instagram.com/reel/DhRFBSnAhMY/"
+   },
+   "tiktok": {
+    "views": 350,
+    "url": "https://www.tiktok.com/@datero6/video/7722253183514381588"
+   }
+  },
+  {
    "title": "¿De qué vive Tierra del Fuego?",
    "published_at": "2026-12-22T13:05:54-03:00",
    "instagram": {
-    "views": 374,
+    "views": 444,
     "url": "https://www.instagram.com/reel/DhQb37YhIxw/"
    },
    "tiktok": {
-    "views": 868,
+    "views": 1032,
     "url": "https://www.tiktok.com/@datero6/video/7722160237473500437"
    }
   },
@@ -37,24 +49,12 @@
    "title": "¿A qué país se parece Santa Cruz?",
    "published_at": "2026-12-21T18:18:12-03:00",
    "instagram": {
-    "views": 1589,
+    "views": 1594,
     "url": "https://www.instagram.com/reel/DhObB9PRNAt/"
    },
    "tiktok": {
-    "views": 1299,
+    "views": 1350,
     "url": "https://www.tiktok.com/@datero6/video/7721869658810289428"
-   }
-  },
-  {
-   "title": "¿De qué vive Santa Cruz?",
-   "published_at": "2026-12-16T19:43:28-03:00",
-   "instagram": {
-    "views": 2823,
-    "url": "https://www.instagram.com/reel/DhBsq29KkmQ/"
-   },
-   "tiktok": {
-    "views": 3756,
-    "url": "https://www.tiktok.com/@datero6/video/7720036209795419444"
    }
   }
  ]
