@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-24T14:20:20-03:00",
+ "updated_at": "2026-12-24T20:04:38-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 6127,
+   "value": 6131,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2509,
+   "value": 2512,
    "unit": "seguidores"
   },
   {
@@ -25,11 +25,11 @@
    "title": "¿De dónde vienen los regalos?",
    "published_at": "2026-12-24T10:29:33-03:00",
    "instagram": {
-    "views": 169,
+    "views": 196,
     "url": "https://www.instagram.com/reel/DhVTxKjhwf1/"
    },
    "tiktok": {
-    "views": 69,
+    "views": 104,
     "url": "https://www.tiktok.com/@datero6/video/7722862147755101461"
    }
   },
@@ -37,11 +37,11 @@
    "title": "¿Cuánto afectan las fiestas de fin de año al consumo y la economía?",
    "published_at": "2026-12-22T19:06:42-03:00",
    "instagram": {
-    "views": 371,
+    "views": 373,
     "url": "https://www.instagram.com/reel/DhRFBSnAhMY/"
    },
    "tiktok": {
-    "views": 542,
+    "views": 544,
     "url": "https://www.tiktok.com/@datero6/video/7722253183514381588"
    }
   },
@@ -49,11 +49,11 @@
    "title": "¿De qué vive Tierra del Fuego?",
    "published_at": "2026-12-22T13:05:54-03:00",
    "instagram": {
-    "views": 553,
+    "views": 560,
     "url": "https://www.instagram.com/reel/DhQb37YhIxw/"
    },
    "tiktok": {
-    "views": 1287,
+    "views": 1311,
     "url": "https://www.tiktok.com/@datero6/video/7722160237473500437"
    }
   }
