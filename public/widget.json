@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-25T23:25:23-03:00",
+ "updated_at": "2026-12-26T08:05:04-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 6146,
+   "value": 6149,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2522,
+   "value": 2523,
    "unit": "seguidores"
   },
   {
@@ -29,7 +29,7 @@
     "url": "https://www.instagram.com/reel/DhVTxKjhwf1/"
    },
    "tiktok": {
-    "views": 171,
+    "views": 179,
     "url": "https://www.tiktok.com/@datero6/video/7722862147755101461"
    }
   },
@@ -37,7 +37,7 @@
    "title": "¿Cuánto afectan las fiestas de fin de año al consumo y la economía?",
    "published_at": "2026-12-22T19:06:42-03:00",
    "instagram": {
-    "views": 385,
+    "views": 394,
     "url": "https://www.instagram.com/reel/DhRFBSnAhMY/"
    },
    "tiktok": {
@@ -49,11 +49,11 @@
    "title": "¿De qué vive Tierra del Fuego?",
    "published_at": "2026-12-22T13:05:54-03:00",
    "instagram": {
-    "views": 595,
+    "views": 597,
     "url": "https://www.instagram.com/reel/DhQb37YhIxw/"
    },
    "tiktok": {
-    "views": 1363,
+    "views": 1374,
     "url": "https://www.tiktok.com/@datero6/video/7722160237473500437"
    }
   }
