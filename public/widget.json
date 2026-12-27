@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-26T22:40:16-03:00",
+ "updated_at": "2026-12-27T05:58:41-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 6167,
+   "value": 6171,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2524,
+   "value": 2526,
    "unit": "seguidores"
   },
   {
@@ -25,11 +25,11 @@
    "title": "¿De dónde vienen los regalos?",
    "published_at": "2026-12-24T10:29:33-03:00",
    "instagram": {
-    "views": 228,
+    "views": 233,
     "url": "https://www.instagram.com/reel/DhVTxKjhwf1/"
    },
    "tiktok": {
-    "views": 185,
+    "views": 186,
     "url": "https://www.tiktok.com/@datero6/video/7722862147755101461"
    }
   },
@@ -41,7 +41,7 @@
     "url": "https://www.instagram.com/reel/DhRFBSnAhMY/"
    },
    "tiktok": {
-    "views": 564,
+    "views": 566,
     "url": "https://www.tiktok.com/@datero6/video/7722253183514381588"
    }
   },
@@ -49,11 +49,11 @@
    "title": "¿De qué vive Tierra del Fuego?",
    "published_at": "2026-12-22T13:05:54-03:00",
    "instagram": {
-    "views": 624,
+    "views": 632,
     "url": "https://www.instagram.com/reel/DhQb37YhIxw/"
    },
    "tiktok": {
-    "views": 1400,
+    "views": 1408,
     "url": "https://www.tiktok.com/@datero6/video/7722160237473500437"
    }
   }
