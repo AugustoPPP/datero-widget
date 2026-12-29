@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-28T16:13:05-03:00",
+ "updated_at": "2026-12-29T00:03:07-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 6210,
+   "value": 6217,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2533,
+   "value": 2535,
    "unit": "seguidores"
   },
   {
@@ -22,14 +22,26 @@
  ],
  "latest_videos": [
   {
+   "title": "¿Quién cosecha los cereales de Argentina?",
+   "published_at": "2026-12-28T19:09:37-03:00",
+   "instagram": {
+    "views": 1529,
+    "url": "https://www.instagram.com/reel/DhghsMmB77h/"
+   },
+   "tiktok": {
+    "views": 1048,
+    "url": "https://www.tiktok.com/@datero6/video/7724480456065895687"
+   }
+  },
+  {
    "title": "¿A qué país se parece Tierra del Fuego?",
    "published_at": "2026-12-28T13:15:03-03:00",
    "instagram": {
-    "views": 1428,
+    "views": 1563,
     "url": "https://www.instagram.com/reel/Dhf55kiPRX6/"
    },
    "tiktok": {
-    "views": 501,
+    "views": 762,
     "url": "https://www.tiktok.com/@datero6/video/7724389124995681556"
    }
   },
@@ -37,24 +49,12 @@
    "title": "¿De dónde vienen los regalos?",
    "published_at": "2026-12-24T10:29:33-03:00",
    "instagram": {
-    "views": 248,
+    "views": 259,
     "url": "https://www.instagram.com/reel/DhVTxKjhwf1/"
    },
    "tiktok": {
-    "views": 198,
+    "views": 202,
     "url": "https://www.tiktok.com/@datero6/video/7722862147755101461"
-   }
-  },
-  {
-   "title": "¿Cuánto afectan las fiestas de fin de año al consumo y la economía?",
-   "published_at": "2026-12-22T19:06:42-03:00",
-   "instagram": {
-    "views": 433,
-    "url": "https://www.instagram.com/reel/DhRFBSnAhMY/"
-   },
-   "tiktok": {
-    "views": 583,
-    "url": "https://www.tiktok.com/@datero6/video/7722253183514381588"
    }
   }
  ]
