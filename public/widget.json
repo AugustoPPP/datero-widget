@@ -1,35 +1,47 @@
 {
- "updated_at": "2026-12-29T09:46:59-03:00",
+ "updated_at": "2026-12-29T18:18:55-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 6225,
+   "value": 6231,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2535,
+   "value": 2552,
    "unit": "seguidores"
   },
   {
    "id": "youtube",
    "label": "YouTube",
-   "value": 102,
+   "value": 103,
    "unit": "suscriptores"
   }
  ],
  "latest_videos": [
   {
+   "title": "¿De qué vive Tucumán?",
+   "published_at": "2026-12-29T13:04:13-03:00",
+   "instagram": {
+    "views": 329,
+    "url": "https://www.instagram.com/reel/DhidmKFTZLM/"
+   },
+   "tiktok": {
+    "views": 3921,
+    "url": "https://www.tiktok.com/@datero6/video/7724757331854118164"
+   }
+  },
+  {
    "title": "¿Quién cosecha los cereales de Argentina?",
    "published_at": "2026-12-28T19:09:37-03:00",
    "instagram": {
-    "views": 1736,
+    "views": 1889,
     "url": "https://www.instagram.com/reel/DhghsMmB77h/"
    },
    "tiktok": {
-    "views": 1212,
+    "views": 1345,
     "url": "https://www.tiktok.com/@datero6/video/7724480456065895687"
    }
   },
@@ -37,24 +49,12 @@
    "title": "¿A qué país se parece Tierra del Fuego?",
    "published_at": "2026-12-28T13:15:03-03:00",
    "instagram": {
-    "views": 1603,
+    "views": 1649,
     "url": "https://www.instagram.com/reel/Dhf55kiPRX6/"
    },
    "tiktok": {
-    "views": 778,
+    "views": 836,
     "url": "https://www.tiktok.com/@datero6/video/7724389124995681556"
-   }
-  },
-  {
-   "title": "¿De dónde vienen los regalos?",
-   "published_at": "2026-12-24T10:29:33-03:00",
-   "instagram": {
-    "views": 261,
-    "url": "https://www.instagram.com/reel/DhVTxKjhwf1/"
-   },
-   "tiktok": {
-    "views": 202,
-    "url": "https://www.tiktok.com/@datero6/video/7722862147755101461"
    }
   }
  ]
