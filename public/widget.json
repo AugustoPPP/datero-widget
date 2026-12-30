@@ -1,35 +1,47 @@
 {
- "updated_at": "2026-12-30T08:59:19-03:00",
+ "updated_at": "2026-12-30T16:42:19-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 6238,
+   "value": 6245,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2572,
+   "value": 2573,
    "unit": "seguidores"
   },
   {
    "id": "youtube",
    "label": "YouTube",
-   "value": 103,
+   "value": 108,
    "unit": "suscriptores"
   }
  ],
  "latest_videos": [
   {
+   "title": "¿A qué país se parece Tucumán?",
+   "published_at": "2026-12-30T12:53:04-03:00",
+   "instagram": {
+    "views": 1408,
+    "url": "https://www.instagram.com/reel/DhlBIZ6iuQ2/"
+   },
+   "tiktok": {
+    "views": 408,
+    "url": "https://www.tiktok.com/@datero6/video/7725125480629767476"
+   }
+  },
+  {
    "title": "¿En qué año volaron más pasajeros en Argentina?",
    "published_at": "2026-12-29T20:46:33-03:00",
    "instagram": {
-    "views": 1593,
+    "views": 1725,
     "url": "https://www.instagram.com/reel/DhjSiMzTk4O/"
    },
    "tiktok": {
-    "views": 1258,
+    "views": 1569,
     "url": "https://www.tiktok.com/@datero6/video/7724876529838116117"
    }
   },
@@ -37,24 +49,12 @@
    "title": "¿De qué vive Tucumán?",
    "published_at": "2026-12-29T13:04:13-03:00",
    "instagram": {
-    "views": 488,
+    "views": 536,
     "url": "https://www.instagram.com/reel/DhidmKFTZLM/"
    },
    "tiktok": {
-    "views": 6710,
+    "views": 7003,
     "url": "https://www.tiktok.com/@datero6/video/7724757331854118164"
-   }
-  },
-  {
-   "title": "¿Quién cosecha los cereales de Argentina?",
-   "published_at": "2026-12-28T19:09:37-03:00",
-   "instagram": {
-    "views": 1939,
-    "url": "https://www.instagram.com/reel/DhghsMmB77h/"
-   },
-   "tiktok": {
-    "views": 1500,
-    "url": "https://www.tiktok.com/@datero6/video/7724480456065895687"
    }
   }
  ]
