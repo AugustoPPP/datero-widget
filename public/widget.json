@@ -1,57 +1,57 @@
 {
- "updated_at": "2026-12-31T14:57:59-03:00",
+ "updated_at": "2026-12-31T20:42:55-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 6260,
+   "value": 6274,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2586,
+   "value": 2592,
    "unit": "seguidores"
   },
   {
    "id": "youtube",
    "label": "YouTube",
-   "value": 109,
+   "value": 110,
    "unit": "suscriptores"
   }
  ],
  "latest_videos": [
   {
    "title": "¿Cómo fue 2026?",
-   "published_at": "2026-12-31T13:19:56-03:00",
-   "instagram": null,
+   "published_at": "2026-12-31T17:23:51-03:00",
+   "instagram": {
+    "views": 612,
+    "url": "https://www.instagram.com/reel/DhoE5wRtZD_/"
+   },
    "tiktok": {
-    "views": 66,
+    "views": 454,
     "url": "https://www.tiktok.com/@datero6/video/7725503652311387398"
    }
+  },
+  {
+   "title": "¿Cómo fue 2026?",
+   "published_at": "2026-12-31T17:20:07-03:00",
+   "instagram": {
+    "views": 1035,
+    "url": "https://www.instagram.com/reel/DhoEd4lsGg0/"
+   },
+   "tiktok": null
   },
   {
    "title": "¿De qué vive Salta?",
    "published_at": "2026-12-30T19:37:43-03:00",
    "instagram": {
-    "views": 2245,
+    "views": 2682,
     "url": "https://www.instagram.com/reel/Dhlvc2gCN3H/"
    },
    "tiktok": {
-    "views": 2354,
+    "views": 2491,
     "url": "https://www.tiktok.com/@datero6/video/7725126748525841684"
-   }
-  },
-  {
-   "title": "¿A qué país se parece Tucumán?",
-   "published_at": "2026-12-30T12:53:04-03:00",
-   "instagram": {
-    "views": 1824,
-    "url": "https://www.instagram.com/reel/DhlBIZ6iuQ2/"
-   },
-   "tiktok": {
-    "views": 1668,
-    "url": "https://www.tiktok.com/@datero6/video/7725125480629767476"
    }
   }
  ]
