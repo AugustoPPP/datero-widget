@@ -1,22 +1,22 @@
 {
- "updated_at": "2026-12-30T22:07:41-03:00",
+ "updated_at": "2026-12-31T06:35:06-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 6248,
+   "value": 6254,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2576,
+   "value": 2584,
    "unit": "seguidores"
   },
   {
    "id": "youtube",
    "label": "YouTube",
-   "value": 109,
+   "value": 108,
    "unit": "suscriptores"
   }
  ],
@@ -25,11 +25,11 @@
    "title": "¿De qué vive Salta?",
    "published_at": "2026-12-30T19:37:43-03:00",
    "instagram": {
-    "views": 408,
+    "views": 1682,
     "url": "https://www.instagram.com/reel/Dhlvc2gCN3H/"
    },
    "tiktok": {
-    "views": 469,
+    "views": 1626,
     "url": "https://www.tiktok.com/@datero6/video/7725126748525841684"
    }
   },
@@ -37,11 +37,11 @@
    "title": "¿A qué país se parece Tucumán?",
    "published_at": "2026-12-30T12:53:04-03:00",
    "instagram": {
-    "views": 1557,
+    "views": 1689,
     "url": "https://www.instagram.com/reel/DhlBIZ6iuQ2/"
    },
    "tiktok": {
-    "views": 951,
+    "views": 1523,
     "url": "https://www.tiktok.com/@datero6/video/7725125480629767476"
    }
   },
@@ -49,11 +49,11 @@
    "title": "¿En qué año volaron más pasajeros en Argentina?",
    "published_at": "2026-12-29T20:46:33-03:00",
    "instagram": {
-    "views": 1791,
+    "views": 1839,
     "url": "https://www.instagram.com/reel/DhjSiMzTk4O/"
    },
    "tiktok": {
-    "views": 1607,
+    "views": 1657,
     "url": "https://www.tiktok.com/@datero6/video/7724876529838116117"
    }
   }
