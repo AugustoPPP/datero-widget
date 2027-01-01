@@ -1,35 +1,47 @@
 {
- "updated_at": "2027-01-01T13:48:08-03:00",
+ "updated_at": "2027-01-01T20:50:41-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 6283,
+   "value": 6312,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2598,
+   "value": 2600,
    "unit": "seguidores"
   },
   {
    "id": "youtube",
    "label": "YouTube",
-   "value": 110,
+   "value": 112,
    "unit": "suscriptores"
   }
  ],
  "latest_videos": [
   {
+   "title": "¿De qué vive Santiago del Estero?",
+   "published_at": "2027-01-01T19:16:37-03:00",
+   "instagram": {
+    "views": 1562,
+    "url": "https://www.instagram.com/reel/Dhq2XqkhrbV/"
+   },
+   "tiktok": {
+    "views": 634,
+    "url": "https://www.tiktok.com/@datero6/video/7725966531410152712"
+   }
+  },
+  {
    "title": "¿Cómo fue 2026?",
    "published_at": "2026-12-31T17:23:51-03:00",
    "instagram": {
-    "views": 1558,
+    "views": 1647,
     "url": "https://www.instagram.com/reel/DhoE5wRtZD_/"
    },
    "tiktok": {
-    "views": 554,
+    "views": 580,
     "url": "https://www.tiktok.com/@datero6/video/7725503652311387398"
    }
   },
@@ -37,22 +49,10 @@
    "title": "¿Cómo fue 2026?",
    "published_at": "2026-12-31T17:20:07-03:00",
    "instagram": {
-    "views": 1358,
+    "views": 1412,
     "url": "https://www.instagram.com/reel/DhoEd4lsGg0/"
    },
    "tiktok": null
-  },
-  {
-   "title": "¿De qué vive Salta?",
-   "published_at": "2026-12-30T19:37:43-03:00",
-   "instagram": {
-    "views": 2770,
-    "url": "https://www.instagram.com/reel/Dhlvc2gCN3H/"
-   },
-   "tiktok": {
-    "views": 2737,
-    "url": "https://www.tiktok.com/@datero6/video/7725126748525841684"
-   }
   }
  ]
 }
