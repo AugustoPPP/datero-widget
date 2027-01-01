@@ -1,16 +1,16 @@
 {
- "updated_at": "2027-01-01T04:12:40-03:00",
+ "updated_at": "2027-01-01T13:48:08-03:00",
  "followers": [
   {
    "id": "instagram",
    "label": "Instagram",
-   "value": 6279,
+   "value": 6283,
    "unit": "seguidores"
   },
   {
    "id": "tiktok",
    "label": "TikTok",
-   "value": 2596,
+   "value": 2598,
    "unit": "seguidores"
   },
   {
@@ -25,11 +25,11 @@
    "title": "¿Cómo fue 2026?",
    "published_at": "2026-12-31T17:23:51-03:00",
    "instagram": {
-    "views": 1428,
+    "views": 1558,
     "url": "https://www.instagram.com/reel/DhoE5wRtZD_/"
    },
    "tiktok": {
-    "views": 509,
+    "views": 554,
     "url": "https://www.tiktok.com/@datero6/video/7725503652311387398"
    }
   },
@@ -37,7 +37,7 @@
    "title": "¿Cómo fue 2026?",
    "published_at": "2026-12-31T17:20:07-03:00",
    "instagram": {
-    "views": 1298,
+    "views": 1358,
     "url": "https://www.instagram.com/reel/DhoEd4lsGg0/"
    },
    "tiktok": null
@@ -46,11 +46,11 @@
    "title": "¿De qué vive Salta?",
    "published_at": "2026-12-30T19:37:43-03:00",
    "instagram": {
-    "views": 2740,
+    "views": 2770,
     "url": "https://www.instagram.com/reel/Dhlvc2gCN3H/"
    },
    "tiktok": {
-    "views": 2594,
+    "views": 2737,
     "url": "https://www.tiktok.com/@datero6/video/7725126748525841684"
    }
   }
